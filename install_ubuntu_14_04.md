@@ -1,6 +1,13 @@
 # Introduction
 
-This page documents the installation of pcbre onto Ubuntu 14.04 LTS or Debian Jessie. These instructions were tested as working on Aug 15, 2015.
+This page documents the installation of pcbre onto Debian Jessie and derivative distributions. The known and expected compatibility list is shown below.
+
+OS                         | Notes
+-------------------------- | -----------------------------------
+Debian 8.1 "Jessie"        | Tested working Aug 15, 2015
+Ubuntu 14.04 "Trusty Tahr" | Tested working Aug 15, 2015
+Mint 17 and later 'Qiana'  | Expected to work - debian upstream
+
 
 While the following process sounds complex - it should be relatively painless to complete. If things don't work, please visit us in #pcbre on freenode, and someone will be happy to assist.
 
