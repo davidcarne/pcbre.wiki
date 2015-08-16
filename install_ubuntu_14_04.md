@@ -1,6 +1,6 @@
 # Introduction
 
-This page documents the installation of pcbre onto Ubuntu 14.04 LTS. These instructions were tested as working on Aug 15, 2015.
+This page documents the installation of pcbre onto Ubuntu 14.04 LTS or Debian Jessie. These instructions were tested as working on Aug 15, 2015.
 
 While the following process sounds complex - it should be relatively painless to complete. If things don't work, please visit us in #pcbre on freenode, and someone will be happy to assist.
 
@@ -20,11 +20,11 @@ PCBRE needs a number of packages for functionality. A subset of these can be fou
 
 ## Building and installing OpenCV
 
-PCBRE requires OpenCV 3.0 or greater, as prior versions do not support python3. Unfortunately, OpenCV 3 is not yet available from the ubuntu package repositories, so we will need to build it from source. This section will go away once Ubuntu has an OpenCV 3.0 package.
+PCBRE requires OpenCV 3.0 or greater, as prior versions do not support python3. Unfortunately, OpenCV 3 is not yet available from the OS package repositories, so we will need to build it from source. This section will go away once Ubuntu and Debian have an OpenCV 3.0 package.
 
 First - we need to install all of the dependencies for building OpenCV:
 
-    sudo apt-get -y install libopencv-dev build-essential cmake git libgtk2.0-dev pkg-config python-dev python-numpy libdc1394-22 libdc1394-22-dev libjpeg-dev libpng12-dev libtiff4-dev libjasper-dev libavcodec-dev libavformat-dev libswscale-dev libxine-dev libgstreamer0.10-dev libgstreamer-plugins-base0.10-dev libv4l-dev libtbb-dev libqt4-dev libmp3lame-dev libopencore-amrnb-dev libopencore-amrwb-dev libtheora-dev libvorbis-dev libxvidcore-dev x264 v4l-utils unzip wget
+    sudo apt-get -y install libopencv-dev build-essential cmake git libgtk2.0-dev pkg-config python-dev python-numpy libdc1394-22 libdc1394-22-dev libjpeg-dev libpng12-dev libtiff5-dev libjasper-dev libavcodec-dev libavformat-dev libswscale-dev libgstreamer0.10-dev libgstreamer-plugins-base0.10-dev libv4l-dev libtbb-dev libqt4-dev libmp3lame-dev libopencore-amrnb-dev libopencore-amrwb-dev libtheora-dev libvorbis-dev libxvidcore-dev x264 v4l-utils unzip wget
 
 Create a directory to build and OpenCV in. I usually do this in `/tmp`, but anywhere will do.
 
