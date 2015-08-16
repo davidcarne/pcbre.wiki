@@ -3,7 +3,7 @@
 
 # Installation
 
-- [Ubuntu 14.04 LTS](install_ubuntu_14_04)
+- [Ubuntu 14.04 LTS "Trusty Tahr" / Debian 8.1 "Jessie" / Mint 17+ "Qiana"](install_ubuntu_14_04)
  
 # Tutorials
 
