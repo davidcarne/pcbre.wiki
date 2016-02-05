@@ -16,6 +16,15 @@ Installation of PCBRE is currently somewhat complex. The following pages documen
 - Anything older than the above. PCBRE requires a large set of bleeding edge packages. Supporting old installs will be quite painful.
 - CentOS / RHEL. No python3
 
+## Unsupported Hardware
+
+-Graphics cards with less than OpenGL 3.0 (if this is not present the software will install but not load images due to the shaders).
+ 
+To check run in terminal:
+
+sudo apt-get install mesa-utils
+glxinfo | grep "OpenGL version"
+
 # Tutorials
 
 - Getting Started with PCBRE - Coming Soon
