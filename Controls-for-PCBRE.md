@@ -1,4 +1,7 @@
-# Keyboard Shortcuts for PCBRE
+# Controls for PCBRE
+Scroll wheel is zoom
+Right Click is pan
+Ctrl + S is Save
 
 Tab is raise controls
 Left is nudge left
