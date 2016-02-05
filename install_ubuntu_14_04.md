@@ -6,6 +6,7 @@ OS                         | Notes
 -------------------------- | -----------------------------------
 Debian 8.1 "Jessie"        | Tested working Aug 15, 2015
 Ubuntu 14.04 "Trusty Tahr" | Tested working Aug 15, 2015
+Ubuntu 15.10 "Wily Werewolf" | Tested working Feb 4, 2016
 Mint 17 and later 'Qiana'  | Expected to work - debian upstream
 
 
