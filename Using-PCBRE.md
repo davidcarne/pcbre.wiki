@@ -1,6 +1,6 @@
 This needs further work to tidy up and make readable but is currently a dump of transcripts with david carne:
 
-## 
+## Vias
     Go to the stackup dialog, right click, add a viapair (need at least two layers)
     long-click on the Via icon, then select the created viapair
     Click on the window to add vias
