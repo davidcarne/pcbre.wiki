@@ -24,5 +24,6 @@ S is Select Tool
 
 1-9 changes the layers
 
-Shift + Scroll Wheel is to Change Track/Via Width
+Shift + Scroll Wheel is to Change Track Width
+Tab when in via mode allows you to change diameter of Via
 Tab on Component Tool allows you to change the type of component
