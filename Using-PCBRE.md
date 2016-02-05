@@ -1,9 +1,9 @@
 This needs further work to tidy up and make readable but is currently a dump of transcripts with david carne:
 
 ## Vias
-    Go to the stackup dialog, right click, add a viapair (need at least two layers)
-    long-click on the Via icon, then select the created viapair
-    Click on the window to add vias
+Go to the stackup dialog, right click, add a viapair (need at least two layers)
+long-click on the Via icon, then select the created viapair
+Click on the window to add vias
 
 
 ## Cancel traces/airwires and components
@@ -13,15 +13,15 @@ Use the s button to select
 This is to cycle through image order ie ie if you have more than 1 image per PCB layer (For example, lets say you took a bunch of pics with the parts all on and a scan with parts removed but all are All of the pictures correspond to the "top layer"). Because PCBRE can re-project perspctive images - I'm sure you've used that bit), cycle image order changes the order that those are drawn, in case they overlap. Its great for when you don't want to depopulate a board, and some of the angles of photograph have tall components obstructing the board.
 
 ## Keypoint Alignment:
-    once you have one piece of imagery (imported via RectAlign)
-    you then can align something else to it via Keypoints
-    Basically, go to the "aligned" tab in the keypoint align window
-    add keypoints, drag them to where they should be in world space
-    (you'll want to hide the layer you're adding while doing so)
-    then go back to the unaligned tab, and move those keypoints to where they should be on the unaligned image
-    you'll need to check the 'use' checkbox to get them to show up in that tab
-    so, after doing that, you should have at least 4 keypoints in that dropdown menu
-    Then when you click save, and associate imagery with a layer, it should work
+once you have one piece of imagery (imported via RectAlign)
+you then can align something else to it via Keypoints
+Basically, go to the "aligned" tab in the keypoint align window
+add keypoints, drag them to where they should be in world space
+(you'll want to hide the layer you're adding while doing so)
+then go back to the unaligned tab, and move those keypoints to where they should be on the unaligned image
+you'll need to check the 'use' checkbox to get them to show up in that tab
+so, after doing that, you should have at least 4 keypoints in that dropdown menu
+Then when you click save, and associate imagery with a layer, it should work
 
 ## Airwires
 
