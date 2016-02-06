@@ -1,5 +1,14 @@
 This needs further work to tidy up and make readable but is currently a dump of transcripts with david carne:
 
+## Rotating Components
+With regards to rotating components; you can use the "theta" field in the component editor. You can also use the shift-click placement mode for components.
+
+## Colors of Layer Traces
+For colors of layer traces; just open the edit stackup dialog and double click the color box.
+
+## Load a saved pcbre project
+In terminal run: pcbre name_of_save
+
 ## Vias
 Go to the stackup dialog, right click, add a viapair (need at least two layers)
 long-click on the Via icon, then select the created viapair
