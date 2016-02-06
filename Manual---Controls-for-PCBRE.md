@@ -2,6 +2,7 @@
 * Scroll wheel is zoom
 * Right Click is pan
 * Ctrl + S is Save
+* Ctrl + Shift + S is Save As
 * Shift + Left Mouse Click is Placment Mode for Components
 
 * Tab is raise controls
