@@ -2,6 +2,7 @@
 Scroll wheel is zoom
 Right Click is pan
 Ctrl + S is Save
+Shift + Left Mouse Click is Placment Mode for Components
 
 Tab is raise controls
 Left is nudge left
@@ -21,6 +22,7 @@ V is Via Tool
 T is Trace Tool
 A is Airwire Tool
 S is Select Tool
+N is Name Tool
 
 1-9 changes the layers
 
