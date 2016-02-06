@@ -10,8 +10,8 @@
 * Right is nudge right
 * Up is nudge up
 * Down is nudge down
-* X is flip x
-* Shift-x is flip y
+* F is flip x
+* Shift+F is flip y
 * Ctrl+R is rotate 90
 * Ctrl+Shift+R is rotate -90
 * ] is cycle image draw order
