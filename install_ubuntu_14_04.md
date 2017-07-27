@@ -7,6 +7,7 @@ OS                         | Notes
 Debian 8.1 "Jessie"        | Tested working Aug 15, 2015
 Ubuntu 14.04 "Trusty Tahr" | Tested working Aug 15, 2015
 Ubuntu 15.10 "Wily Werewolf" | Tested working Feb 4, 2016
+Ubuntu 16.04 "Xenial Xerus" LTS | Tested working July 25th 2017
 Mint 17 and later 'Qiana'  | Expected to work - debian upstream
 
 
@@ -65,6 +66,8 @@ First - cd to the location at which to install pcbre. As PCBRE is currently in d
     cd pcbre
     
 A 'virtualenv' is a python environment isolated from the rest of your system. We create and use one of these environments to try and avoid contaminating the rest of your system with some of the more 'custom' packages that pcbre uses. We still rely on the system packages environment though, since certain packages (PySide, OpenCV) are somewhat infeasible to install in a VM.
+
+CHECK YOUR VERSION OF PYTHON using command: python3 -V. If the command returns python3.5 then change the python version below.
 
     virtualenv --system-site-packages -p python3.4 .env
     . .env/bin/activate
